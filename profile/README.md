@@ -19,6 +19,7 @@
 | [**sumit-mcp**](https://github.com/Digitizers/sumit-mcp) | 🧾 Connect AI agents to SUMIT — Israeli invoicing and payments |
 | [**cloudways-mcp**](https://github.com/Digitizers/cloudways-mcp) | ☁️ Manage Cloudways servers and apps from any MCP client |
 | [**hostinger-mcp**](https://github.com/Digitizers/hostinger-mcp) | 🖥️ Hostinger hosting, VPS and DNS management for agents |
+| [**bunny-mcp**](https://github.com/Digitizers/bunny-mcp) | 🐰 Bunny.net CDN, storage and video for agents — secret-redacting, read-only by default |
 | [**elementor-mcp**](https://github.com/Digitizers/elementor-mcp) | 🎨 Build and edit Elementor/WordPress pages with AI |
 | [**aura-mcp**](https://github.com/Digitizers/aura-mcp) | 🔮 Drive the Aura site-management dashboard from agents |
 | [**meta-ads-mcp**](https://github.com/Digitizers/meta-ads-mcp) | 📣 Meta Ads campaigns and insights for AI agents |
