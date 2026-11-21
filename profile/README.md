@@ -43,7 +43,7 @@
 | [**siteagent-elementor-studio**](https://github.com/Digitizers/siteagent-elementor-studio) | 🎛️ Elementor studio tooling for SiteAgent |
 | [**sumit-api**](https://github.com/Digitizers/sumit-api) | 💳 Pure TypeScript helpers for SUMIT (OfficeGuy) payments |
 | [**sumit-react**](https://github.com/Digitizers/sumit-react) | ⚛️ React components and Next.js route helpers for SUMIT |
-| [**digitizer-pro-tools**](https://github.com/Digitizers/digitizer-pro-tools) | 🧰 Modular WordPress toolbox plugin — 9 modules, from a multilingual cookie-consent banner to post duplication |
+| [**digitizer-pro-tools**](https://github.com/Digitizers/digitizer-pro-tools) | 🧰 Modular WordPress toolbox plugin - 20+ modules, from a multilingual cookie-consent banner to post duplication |
 
 ## Closed Source (How We Work)
 
